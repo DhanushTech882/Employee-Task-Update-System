@@ -1,0 +1,12 @@
+{% extends "base.html" %} {% block content %}
+
+<h2>Update Work</h2>
+
+<form method="post">
+  <input name="task" placeholder="Task" required />
+  <input name="percent" placeholder="Completion %" required />
+  <input name="time" placeholder="Time Spent" required />
+  <button>Submit</button>
+</form>
+
+{% endblock %}

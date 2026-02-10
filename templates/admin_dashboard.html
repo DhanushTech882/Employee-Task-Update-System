@@ -1,0 +1,12 @@
+{% extends "base.html" %} {% block content %}
+
+<h2>Admin Dashboard</h2>
+
+<p>Total Employees: <b>{{total}}</b></p>
+<p>Completed Works: <b>{{completed}}</b></p>
+
+<button onclick="location.href = '/add_employee'">Add Employee</button>
+<button onclick="location.href = '/reports'">View Reports</button>
+<button onclick="location.href = '/logout'">Logout</button>
+
+{% endblock %}

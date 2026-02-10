@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      body {
+        font-family: Arial;
+        background: white;
+        padding: 30px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        border: 1px solid #ccc;
+        padding: 10px;
+        text-align: center;
+      }
+      th {
+        background: #0a7f9c;
+        color: white;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h2>Work Reports</h2>
+
+    <table>
+      <tr>
+        <th>ID</th>
+        <th>Employee</th>
+        <th>Task</th>
+        <th>%</th>
+        <th>Time</th>
+        <th>Date</th>
+        <th>Submitted</th>
+      </tr>
+
+      {% for r in data %}
+      <tr>
+        <td>{{r[0]}}</td>
+        <td>{{r[1]}}</td>
+        <td>{{r[2]}}</td>
+        <td>{{r[3]}}</td>
+        <td>{{r[4]}}</td>
+        <td>{{r[5]}}</td>
+        <td>{{r[6]}}</td>
+      </tr>
+      {% endfor %}
+    </table>
+  </body>
+</html>
